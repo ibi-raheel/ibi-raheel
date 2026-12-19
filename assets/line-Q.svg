@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Quality Line: 9 stations.">
+<defs><style>@keyframes run{to{stroke-dashoffset:-44}}.train{animation:run 1.4s linear infinite}@keyframes beat{0%,100%{opacity:1}50%{opacity:.25}}.beat{animation:beat 1.6s ease-in-out infinite}@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(3);opacity:0}}.ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out infinite}@keyframes flip{0%,92%{opacity:1}96%{opacity:.35}100%{opacity:1}}.flip{animation:flip 4s steps(1) infinite}</style></defs>
+<rect width="1280" height="320" rx="28" fill="#27c4e8"/>
+<path d="M0 12H1280V292a28 28 0 0 1-28 28H28a28 28 0 0 1-28-28Z" fill="#111317"/>
+<circle cx="88.0" cy="92.0" r="32" fill="#27c4e8"/><text x="88.0" y="105.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="36" font-weight="800" fill="#111317" text-anchor="middle">Q</text>
+<text x="140.0" y="82.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" fill="#737885" text-anchor="start" letter-spacing="2.4">CHAPTER 03  ·  NOV 2026  ·  9 STATIONS</text>
+<text x="138.0" y="122.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="42" font-weight="800" fill="#f3f4f6" text-anchor="start" letter-spacing="-1.4">Quality Line</text>
+<text x="1224.0" y="122.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" font-weight="400" fill="#a2a6b0" text-anchor="end">Quality, yield and reliability.</text>
+<path d="M90.0,262.0 L1190.0,262.0" fill="none" stroke="#27c4e8" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/><path class="train" d="M90.0,262.0 L1190.0,262.0" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-dasharray="2 42" stroke-linecap="round"/>
+<circle cx="130.0" cy="262.0" r="8" fill="#fff" stroke="#111317" stroke-width="4"/>
+<text x="134.0" y="240.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#dde0e6" text-anchor="start" transform="rotate(-32 134.0 240.0)">CNC Window</text>
+<circle cx="257.5" cy="262.0" r="8" fill="#fff" stroke="#111317" stroke-width="4"/>
+<text x="261.5" y="240.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#dde0e6" text-anchor="start" transform="rotate(-32 261.5 240.0)">Yield Lens</text>
+<circle cx="385.0" cy="262.0" r="8" fill="#fff" stroke="#111317" stroke-width="4"/>
+<text x="389.0" y="240.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#dde0e6" text-anchor="start" transform="rotate(-32 389.0 240.0)">Lens Yield</text>
+<circle cx="512.5" cy="262.0" r="8" fill="#fff" stroke="#111317" stroke-width="4"/>
+<text x="516.5" y="240.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#dde0e6" text-anchor="start" transform="rotate(-32 516.5 240.0)">CAD Triage</text>
+<circle cx="640.0" cy="262.0" r="8" fill="#fff" stroke="#111317" stroke-width="4"/>
+<text x="644.0" y="240.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#dde0e6" text-anchor="start" transform="rotate(-32 644.0 240.0)">X-ray Drift</text>
+<circle cx="767.5" cy="262.0" r="8" fill="#fff" stroke="#111317" stroke-width="4"/>
+<text x="771.5" y="240.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#dde0e6" text-anchor="start" transform="rotate(-32 771.5 240.0)">Hydraulics</text>
+<circle cx="895.0" cy="262.0" r="8" fill="#fff" stroke="#111317" stroke-width="4"/>
+<text x="899.0" y="240.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#dde0e6" text-anchor="start" transform="rotate(-32 899.0 240.0)">Sheet Breaks</text>
+<circle cx="1022.5" cy="262.0" r="8" fill="#fff" stroke="#111317" stroke-width="4"/>
+<text x="1026.5" y="240.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#dde0e6" text-anchor="start" transform="rotate(-32 1026.5 240.0)">Chillers</text>
+<circle cx="1150.0" cy="262.0" r="8" fill="#fff" stroke="#111317" stroke-width="4"/>
+<text x="1154.0" y="240.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#dde0e6" text-anchor="start" transform="rotate(-32 1154.0 240.0)">Motor Thermal</text>
+</svg>

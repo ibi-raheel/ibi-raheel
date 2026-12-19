@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Inline Inspection Drift Lens: A weld X-ray anomaly detector at 0.9997 AUROC. 5,490 held-out radiograph patches.">
+<rect x="1" y="1" width="418" height="298" rx="20" fill="#181a20" stroke="#262932" stroke-width="2"/>
+<path d="M1 21a20 20 0 0 1 20-20h378a20 20 0 0 1 20 20v9H1z" fill="#27c4e8"/>
+<circle cx="43.0" cy="66.0" r="15" fill="#27c4e8"/><text x="43.0" y="71.8" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="800" fill="#111317" text-anchor="middle">Q</text>
+<text x="68.0" y="71.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#737885" text-anchor="start" letter-spacing="2">STATION 26</text>
+<text x="392.0" y="71.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#737885" text-anchor="end" letter-spacing="1.8">PRIVATE</text>
+<rect x="311.5" y="62" width="10" height="8" rx="1.5" fill="none" stroke="#737885" stroke-width="1.4"/><path d="M313.7 62v-2.6a2.8 2.8 0 0 1 5.6 0V62" fill="none" stroke="#737885" stroke-width="1.4"/>
+<text x="28.0" y="116.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="24" font-weight="700" fill="#f3f4f6" text-anchor="start" letter-spacing="-0.4">A weld X-ray anomaly detector</text>
+<text x="28.0" y="146.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="24" font-weight="700" fill="#f3f4f6" text-anchor="start" letter-spacing="-0.4">at 0.9997 AUROC</text>
+<text x="28.0" y="180.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="400" fill="#a2a6b0" text-anchor="start">5,490 held-out radiograph patches</text>
+<rect x="28" y="240" width="364" height="1.2" fill="#262932"/>
+<text x="28.0" y="273.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="18" font-weight="700" fill="#f3f4f6" text-anchor="start">Inline Inspection Drift Lens</text>
+<text x="392.0" y="273.0" font-family="'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="800" fill="#27c4e8" text-anchor="end" letter-spacing="1.4">LIVE DEMO →</text>
+</svg>
