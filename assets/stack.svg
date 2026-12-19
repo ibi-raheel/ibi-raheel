@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 282" width="1280" height="282" role="img" aria-label="Stack: Claude, Claude Code, MCP, Python, TypeScript, React, Next.js, FastAPI, Supabase, Postgres, PyTorch, LightGBM, scikit-learn, MuJoCo, OpenCascade, OR-Tools, OpenAI, Gemini, AWS Bedrock, Twilio, ElevenLabs, ESP32, Vercel">
+<defs>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" fill-opacity=".06"/></pattern>
+<style>@keyframes pulse{0%,100%{opacity:1}50%{opacity:.2}}.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes ring{0%{r:5;opacity:.7}100%{r:22;opacity:0}}.ring{animation:ring 2.4s ease-out infinite}@keyframes flow{to{stroke-dashoffset:-48}}.flow{animation:flow 1.6s linear infinite}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.r1{animation:rise .9s ease-out both}.r2{animation:rise .9s .25s ease-out both}.r3{animation:rise .9s .5s ease-out both}.r4{animation:rise .9s .75s ease-out both}</style>
+
+</defs>
+<rect width="1280" height="282" rx="28" fill="#0b0c10"/>
+<rect width="1280" height="282" rx="28" fill="url(#dots)"/>
+<rect x="1" y="1" width="1278" height="280" rx="27" fill="none" stroke="#1c1f27" stroke-width="2"/>
+<text x="40" y="54" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="500" fill="#7d8494" text-anchor="start" letter-spacing="3">TOOLS I SHIP WITH</text>
+<rect x="40.0" y="80" width="91.7" height="46" rx="23" fill="#111318" stroke="#c8f560" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="85.84" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#ecedf1" text-anchor="middle">Claude</text>
+<rect x="143.7" y="80" width="134.5" height="46" rx="23" fill="#111318" stroke="#c8f560" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="210.94" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#ecedf1" text-anchor="middle">Claude Code</text>
+<rect x="290.2" y="80" width="77.1" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="328.73" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">MCP</text>
+<rect x="379.3" y="80" width="95.4" height="46" rx="23" fill="#111318" stroke="#c8f560" stroke-opacity="0.7" stroke-width="1.5"/>
+<text x="426.96999999999997" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#ecedf1" text-anchor="middle">Python</text>
+<rect x="486.7" y="80" width="129.4" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="551.39" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">TypeScript</text>
+<rect x="628.1" y="80" width="86.6" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="671.39" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">React</text>
+<rect x="726.7" y="80" width="100.5" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="776.94" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">Next.js</text>
+<rect x="839.2" y="80" width="111.4" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="894.9000000000001" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">FastAPI</text>
+<rect x="962.6" y="80" width="113.1" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="1019.15" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">Supabase</text>
+<rect x="1087.7" y="80" width="113.1" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="1144.25" y="109" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">Postgres</text>
+<rect x="40.0" y="138" width="106.6" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="93.32" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">PyTorch</text>
+<rect x="158.6" y="138" width="119.9" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="218.58999999999997" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">LightGBM</text>
+<rect x="290.5" y="138" width="134.9" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="357.9699999999999" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">scikit-learn</text>
+<rect x="437.4" y="138" width="103.6" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="489.18999999999994" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">MuJoCo</text>
+<rect x="553.0" y="138" width="142.0" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="623.9799999999999" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">OpenCascade</text>
+<rect x="707.0" y="138" width="114.1" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="764.0399999999998" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">OR-Tools</text>
+<rect x="833.1" y="138" width="100.2" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="883.1899999999999" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">OpenAI</text>
+<rect x="945.3" y="138" width="93.7" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="992.14" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">Gemini</text>
+<rect x="1051.0" y="138" width="146.4" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="1124.21" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">AWS Bedrock</text>
+<rect x="40.0" y="196" width="90.0" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="84.99" y="225" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">Twilio</text>
+<rect x="142.0" y="196" width="129.4" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="206.69" y="225" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">ElevenLabs</text>
+<rect x="283.4" y="196" width="93.0" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="329.91999999999996" y="225" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">ESP32</text>
+<rect x="388.4" y="196" width="91.7" height="46" rx="23" fill="#111318" stroke="#23262f" stroke-opacity="1" stroke-width="1.5"/>
+<text x="434.28" y="225" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="500" fill="#a3a9b6" text-anchor="middle">Vercel</text>
+</svg>

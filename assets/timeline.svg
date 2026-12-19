@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-label="The journey: 2024 to 2026.">
+<defs>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" fill-opacity=".06"/></pattern>
+<style>@keyframes pulse{0%,100%{opacity:1}50%{opacity:.2}}.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes ring{0%{r:5;opacity:.7}100%{r:22;opacity:0}}.ring{animation:ring 2.4s ease-out infinite}@keyframes flow{to{stroke-dashoffset:-48}}.flow{animation:flow 1.6s linear infinite}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.r1{animation:rise .9s ease-out both}.r2{animation:rise .9s .25s ease-out both}.r3{animation:rise .9s .5s ease-out both}.r4{animation:rise .9s .75s ease-out both}</style>
+
+</defs>
+<rect width="1280" height="300" rx="28" fill="#0b0c10"/>
+<rect width="1280" height="300" rx="28" fill="url(#dots)"/>
+<rect x="1" y="1" width="1278" height="298" rx="27" fill="none" stroke="#1c1f27" stroke-width="2"/>
+<text x="56" y="60" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="500" fill="#7d8494" text-anchor="start" letter-spacing="3.5">THE ROUTE</text>
+<text x="1224" y="60" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="500" fill="#7d8494" text-anchor="end" letter-spacing="3.5">2024 → NOW</text>
+<line x1="90" y1="150" x2="1190" y2="150" stroke="#23262f" stroke-width="3" stroke-linecap="round"/>
+<line class="flow" x1="90" y1="150" x2="1190" y2="150" stroke="#c8f560" stroke-opacity=".75" stroke-width="3" stroke-dasharray="6 18" stroke-linecap="round"/>
+<circle cx="90.0" cy="150" r="9" fill="#0b0c10" stroke="#a3a9b6" stroke-width="2.5"/>
+<circle cx="90.0" cy="150" r="4" fill="#a3a9b6"/>
+<text x="90.0" y="118" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#7d8494" text-anchor="middle" letter-spacing="2">2024</text>
+<text x="90.0" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ecedf1" text-anchor="middle">Gas transmission</text>
+<text x="90.0" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#7d8494" text-anchor="middle">Exelon / BGE co-op</text>
+<circle cx="273.3" cy="150" r="9" fill="#0b0c10" stroke="#a3a9b6" stroke-width="2.5"/>
+<circle cx="273.3" cy="150" r="4" fill="#a3a9b6"/>
+<text x="273.33333333333337" y="118" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#7d8494" text-anchor="middle" letter-spacing="2">2025</text>
+<text x="273.33333333333337" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ecedf1" text-anchor="middle">Quality engineering</text>
+<text x="273.33333333333337" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#7d8494" text-anchor="middle">Stonhard co-op</text>
+<circle cx="456.7" cy="150" r="9" fill="#0b0c10" stroke="#a3a9b6" stroke-width="2.5"/>
+<circle cx="456.7" cy="150" r="4" fill="#a3a9b6"/>
+<text x="456.6666666666667" y="118" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#7d8494" text-anchor="middle" letter-spacing="2">SPRING '26</text>
+<text x="456.6666666666667" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ecedf1" text-anchor="middle">First agents</text>
+<text x="456.6666666666667" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#7d8494" text-anchor="middle">voice + autonomous</text>
+<circle cx="640.0" cy="150" r="9" fill="#0b0c10" stroke="#a3a9b6" stroke-width="2.5"/>
+<circle cx="640.0" cy="150" r="4" fill="#a3a9b6"/>
+<text x="640.0" y="118" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#7d8494" text-anchor="middle" letter-spacing="2">2026</text>
+<text x="640.0" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ecedf1" text-anchor="middle">Founder mode</text>
+<text x="640.0" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#7d8494" text-anchor="middle">Slate CRE · LUNO</text>
+<circle cx="823.3" cy="150" r="9" fill="#0b0c10" stroke="#a3a9b6" stroke-width="2.5"/>
+<circle cx="823.3" cy="150" r="4" fill="#a3a9b6"/>
+<text x="823.3333333333334" y="118" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#7d8494" text-anchor="middle" letter-spacing="2">SEP '26</text>
+<text x="823.3333333333334" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ecedf1" text-anchor="middle">GalaxyGate win</text>
+<text x="823.3333333333334" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#7d8494" text-anchor="middle">AI agent hackathon</text>
+<circle cx="1006.7" cy="150" r="9" fill="#0b0c10" stroke="#c8f560" stroke-width="2.5"/>
+<circle cx="1006.7" cy="150" r="4" fill="#c8f560"/>
+<text x="1006.6666666666666" y="118" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#c8f560" text-anchor="middle" letter-spacing="2">NOV '26</text>
+<text x="1006.6666666666666" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ecedf1" text-anchor="middle">Industrial AI Lab</text>
+<text x="1006.6666666666666" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#7d8494" text-anchor="middle">31 builds, 29 demos</text>
+<circle class="ring" cx="1190.0" cy="150" r="5" fill="none" stroke="#c8f560" stroke-width="2"/>
+<circle cx="1190.0" cy="150" r="9" fill="#0b0c10" stroke="#c8f560" stroke-width="2.5"/>
+<circle class="pulse" cx="1190.0" cy="150" r="4" fill="#c8f560"/>
+<text x="1190.0" y="118" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="600" fill="#c8f560" text-anchor="middle" letter-spacing="2">DEC '26</text>
+<text x="1190.0" y="194" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#ecedf1" text-anchor="middle">Drexel ME</text>
+<text x="1190.0" y="218" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="400" fill="#7d8494" text-anchor="middle">and what's next</text>
+</svg>
